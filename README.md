@@ -1,3 +1,4 @@
+[![Coverage Status](https://coveralls.io/repos/github/MartinYordanov374/COMP.SE.200-Software-Testing/badge.svg?branch=main)](https://coveralls.io/github/MartinYordanov374/COMP.SE.200-Software-Testing?branch=main)
 # Student template
 
 ## Purpose of this repository
