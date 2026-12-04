@@ -66,4 +66,38 @@ describe('countBy', function(){
         })
     })
 
+    describe('4. Negative testing', function(){
+        describe('4. Invalid collection', function(){
+            it('Null collection - return {}', function(){
+                expect(countBy(null, x => x)).to.deep.equal({})
+            })
+
+            it('Undefined collection - return {}', function(){
+                expect(countBy(undefined, x => x)).to.deep.equal({})
+            })
+
+            it('', function(){
+                expect()
+            })
+        })
+
+        describe('Invalid iteratees', function () {
+            it('Iteratee is null -> TypeError', function () {
+                expect(() => countBy([1, 2], null)).to.throw(TypeError)
+            })
+
+            it('Iteratee is undefined -> TypeError', function () {
+                expect(() => countBy([1, 2], undefined)).to.throw(TypeError)
+            })
+
+            it('Iteratee is a string -> TypeError', function () {
+                expect(() => countBy([1, 2], 'test')).to.throw(TypeError)
+            })
+
+            it('Collection is empty and iteratee is invalid -> no error', function () {
+                expect(countBy([], null)).to.deep.equal({})
+            })
+
+        })
+    })
 });
