@@ -14,18 +14,18 @@ describe('countBy', function(){
         });
 
         it('1.3 One element collection', function(){
-            expect(countBy([1], x => x)).to.deep.equal({'1':1});
+            expect(countBy([1], x => x)).to.deep.equal({'1': 1});
         });
 
         it('1.4 Count distinct keys', function(){
-            expect(countBy([1,2], x => x)).to.deep.equal({'1':1, '2':1});
+            expect(countBy([1,2], x => x)).to.deep.equal({'1': 1, '2': 1});
         });
 
         it('1.5 Count identical keys', function(){
-            expect(countBy([1,1,2,2,2], x => x)).to.deep.equal({'1':2, '2':3});
+            expect(countBy([1,1,2,2,2], x => x)).to.deep.equal({'1': 2, '2': 3});
         });
 
-        it('Count an object collection', function () {
+        it('1.6 Count an object collection', function () {
             expect(countBy({ a: 1, b: 2, c: 1 }, x => x)).to.deep.equal({ '1': 2, '2': 1 })
         });
     
@@ -100,4 +100,21 @@ describe('countBy', function(){
 
         })
     })
+
+    describe('5. Whitebox testing', function(){
+
+        it('Invoke iteratee', function () {
+            const receivedValues = []
+            const iteratee = function (value) {
+                receivedValues.push(value)
+                return value
+            }
+            countBy([1, 2, 3], iteratee)
+
+            expect(receivedValues).to.deep.equal([1, 2, 3])
+        })
+
+        // TODO: Add subs
+    })
+
 });
