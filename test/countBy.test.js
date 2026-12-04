@@ -45,4 +45,25 @@ describe('countBy', function(){
         })
     })
 
+    describe('3. Unexpected key input', function (){
+        it('3.1 Null key', function(){
+            expect(countBy([2,3], x => null)).to.deep.equal({null: 2})
+        })
+
+        it('3.2 Undefined key', function(){
+            expect(countBy([1,2,3], x => undefined)).to.deep.equal({undefined: 3})
+        })
+
+        it('3.3 Special property name', function () {
+            const result = countBy(['__proto__', '__proto__'], x => x)
+
+            expect(Object.prototype.hasOwnProperty.call(result, '__proto__')).to.equal(true)
+            expect(result['__proto__']).to.equal(2)
+        })
+
+        it('3.4 Different data types', function(){
+            expect(countBy([1, '1', 1], x => x)).to.deep.equal({ '1': 3 })
+        })
+    })
+
 });
