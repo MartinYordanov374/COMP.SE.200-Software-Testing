@@ -31,4 +31,18 @@ describe('countBy', function(){
     
     });
 
+    describe('2. Different types', function (){
+        it('2.1 Numbers', function(){
+            expect(countBy([2,3,4], x => x % 2)).to.deep.equal({'0': 2, '1': 1})
+        })
+
+        it('2.2 String', function(){
+            expect(countBy(['sw', 'hw', 'testing', 'sw'], x => x)).to.deep.equal({'sw': 2, 'hw': 1, 'testing': 1});
+        })
+
+        it('2.3 Boolean', function(){
+            expect(countBy([true, false, false], x => x)).to.deep.equal({true: 1, false: 2})
+        })
+    })
+
 });
