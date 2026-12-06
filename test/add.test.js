@@ -3,9 +3,14 @@ import add from '../src/add.js'
 
 describe('Add.js test', () => {
     describe('Adding integers of various signs and magnitude', () => {
-        it('The add function should return 5 for a=2 and b=3', () => {
-            expect(add(2, 3))
-            .to.equal(5)
+        it('The add function should return 7 for a=3 and b=4', () => {
+            expect(add(3, 4))
+            .to.equal(7)
+        })
+
+        it('The add function should return 5.85 for a=3.14 and b=2.71', () => {
+            expect(add(3.14, 2.71))
+            .to.equal(5.85)
         })
 
         it('The add function should work for huge integers', () => {
@@ -13,9 +18,9 @@ describe('Add.js test', () => {
             .to.equal(13535354443)
         })
 
-        it('The add function should sum negative and positive numbers, -1+3 = 2', () => {
-            expect(add(-1, 3))
-            .to.equal(2)
+        it('The add function should sum negative and positive numbers, 0+(-1) = -1', () => {
+            expect(add(0, -1))
+            .to.equal(-1)
         })
 
         it('The add function handle zero sum correctly, 0+0 = 0', () => {
@@ -23,14 +28,14 @@ describe('Add.js test', () => {
             .to.equal(0)
         })
 
-        it('The add function handle zero and a positive number sum correctly, 0+5 = 5', () => {
-            expect(add(0,5))
-            .to.equal(5)
+        it('The add function handle zero and a positive number sum correctly, 0+1 = 1', () => {
+            expect(add(0,1))
+            .to.equal(1)
         })
 
-        it('The add function should correctly sum negative numbers, (-1)+(-15) = -16', () => {
-            expect(add(-1, -15))
-            .to.equal(-16)
+        it('The add function should correctly sum negative numbers, (-3)+(-1) = -4', () => {
+            expect(add(-3, -1))
+            .to.equal(-4)
         })
 
         it('The add function should correctly sum negative numbers with a zero, -34 + 0 = -34', () => {
