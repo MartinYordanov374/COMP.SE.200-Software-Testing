@@ -57,5 +57,9 @@ describe('Filtering tests', () => {
                         {name: 'e-bike', producer: 'BestBikes', inStock: true}
                 ])
         })
+
+        it('Function should be able to handle no products on the website and return an empty list', () => {
+             expect(filter([], (product) => true)).to.deep.equal([[]])
+        })
     })
 })
