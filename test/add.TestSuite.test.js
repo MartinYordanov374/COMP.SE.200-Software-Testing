@@ -1,7 +1,7 @@
 import { assert, expect } from 'chai'
 import add from '../src/add.js'
 
-describe('Add.js test', () => {
+describe('Add.js test from the documentation with additional test cases', () => {
     describe('Adding integers of various signs and magnitude', () => {
         it('The add function should return 7 for a=3 and b=4', () => {
             expect(add(3, 4))
