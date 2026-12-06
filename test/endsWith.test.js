@@ -36,7 +36,44 @@ describe('endsWith', function(){
         it('2.5 Longer target string', function(){
             expect(endsWith('abc', 'abcd')).to.equal(false)
         })
-
     })
 
+    
+    describe('3. Position - implementation checking', function(){
+        it('3.1 Ends with position first', function(){
+            expect(endsWith('abcd', 'd', 1)).to.equal(true)
+        })
+
+        it('3.2 Ends with position last', function(){
+            expect(endsWith('abcd', 'd', 4)).to.equal(true)
+        })
+
+        it('3.3 Ends with position middle', function(){
+            expect(endsWith('abcd', 'bc', 4)).to.equal(true)
+        })
+
+        it('3.4 Ends with position middle shorter target', function(){
+            expect(endsWith('abcd', 'bc', 3)).to.equal(true)
+        })
+
+        it('3.5 Ends with position', function(){
+            expect(endsWith('abcd', 'bc', 2)).to.equal(false)
+        })
+
+        it('3.6 Ends with further in the string - 3', function(){
+            expect(endsWith('abcd', 'c', 2)).to.equal(true)
+        })
+
+        it('3.7 Ends with further - 2', function(){
+            expect(endsWith('abc', 'b', 2)).to.equal(true)
+        })
+
+        it('3.8 Zero postion', function(){
+            expect(endsWith('abc', 'a', 0)).to.equal(false)
+        })
+
+        it('3.9 Negative position', function () {
+            expect(endsWith('abc', 'a', -2)).to.equal(false)
+        }) 
+    })
 })
