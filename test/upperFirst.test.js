@@ -6,11 +6,33 @@ import upperFirst from '../src/upperFirst.js'
 // a user sees a description start with a capital letter.
 describe('upperFirst functionality testing', () => {
     describe('Happy path test cases', () => {
+       it('A word with an upper case letter only in the beginning should be retured the same', () => {
+        expect(upperFirst('Test')).to.equal('Test')
+       })
+
+       it('All-caps strings should be returned as all-caps strings', () => {
+        expect(upperFirst('TEST')).to.equal('TEST')
+       })
+
+        it('A non-uppercase first letter string should be return as such', () => {
+            expect(upperFirst('test')).to.equal('Test')
+       })
+
+        it('The function works for kebab-case strings', () => {
+            expect(upperFirst('testing-the-kebab-case')).to.equal('Testing-the-kebab-case')
+       })
        
+        it('The function works for snake_case words', () => {
+            expect(upperFirst('testing_the_snake_case')).to.equal('Testing_the_snake_case')
+       })
+
+        it('The function works for camelCase', () => {
+            expect(upperFirst('TestingTheCamelCase')).to.equal('TestingTheCamelCase')
+       })
     })
 
     describe('Negative path test cases', () => {
-        describe('It should throw TypeError when non-string data types are sent as parameters', () => {
+        describe('The function should throw TypeError when non-string data types are sent as parameters', () => {
             it('Empty list as a parameter causes the function to throw a TypeError', () => {
                 assert.throws(() => upperFirst([]), TypeError)
             })
@@ -49,5 +71,6 @@ describe('upperFirst functionality testing', () => {
                 expect(upperFirst('     ')).to.equal('')
             })
         })
+
     })
 })
