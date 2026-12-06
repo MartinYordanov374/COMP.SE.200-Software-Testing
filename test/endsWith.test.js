@@ -76,4 +76,56 @@ describe('endsWith', function(){
             expect(endsWith('abc', 'a', -2)).to.equal(false)
         }) 
     })
+    
+    describe('4. Wrong types', function(){
+        it('4.1 Decimal position', function () {
+            expect(endsWith('abc', 'c', 2.6)).to.equal(false)
+        })
+
+        it('4.2 Boolean position', function () {
+            expect(endsWith('abc', 'c', true)).to.equal(false)
+        })
+
+        it('4.3 Boolean target', function () {
+            expect(endsWith('true', true)).to.equal(false)
+        })
+
+        it('4.4 Undefined position', function () {
+            expect(endsWith('abc', 'a', undefined)).to.equal(true);
+        });
+
+        it('4.5 Null position', function () {
+            expect(endsWith('abc', 'a', null)).to.equal(false);
+        });
+
+        it('4.6 Nan position', function () {
+            expect(endsWith('abc', 'a', NaN)).to.equal(false);
+        });
+    })
+
+    describe('5. Error situations', function(){
+        it('5.1 Undefined string -> TypeError', function () {
+            expect(() => endsWith(undefined, 'a')).to.throw(TypeError);
+        });
+
+        it('5.2 Missing target -> TypeError', function () {
+            expect(() => endsWith('abc')).to.throw(TypeError);
+        });
+
+        it('5.3 Numeric target', function () {
+            expect(() => endsWith('123', 3)).to.throw(TypeError)
+        })
+
+        it('5.4 Null target', function () {
+            expect(() => endsWith('abc', null)).to.throw(TypeError)
+        })
+
+        it('5.5 Array with matching character', function () {
+            expect(() => endsWith('abc', ['c'])).to.throw(TypeError);
+        });
+
+        it('5.6 Array as string argument', function () {
+            expect(() => endsWith(['a', 'b'], 'b')).to.throw(TypeError);
+        });
+    })
 })
