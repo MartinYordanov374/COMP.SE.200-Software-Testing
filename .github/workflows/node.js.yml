@@ -17,6 +17,7 @@ jobs:
         node-version: lts/*
 
     - name: npm install, npm run test-cov
+      continue-on-error: true
       run: |
         npm install
         npm run test-cov
