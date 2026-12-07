@@ -1,5 +1,5 @@
 # COMP.SE.200 Software Testing CI Project
-[![Coverage Status ](https://coveralls.io/repos/github/MartinYordanov374/COMP.SE.200-Software-Testing/badge.svg?branch=main)](https://coveralls.io/github/MartinYordanov374/COMP.SE.200-Software-Testing?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/MartinYordanov374/COMP.SE.200-Software-Testing/badge.svg)](https://coveralls.io/github/MartinYordanov374/COMP.SE.200-Software-Testing?branch=main)
 # Tech Stack 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748.svg?style=for-the-badge&logo=mocha&logoColor=white)
@@ -10,7 +10,7 @@
 1. [Project Introduction](#Project-introduction)
 1. [What we strived to achieve and learn through this project?](#What-we-strived-to-achieve-and-learn-through-this-project)
 2. [Project Structure](#Project-Structure)
-3. [Testing Approaches](#Testing-approach)
+3. [Testing Approaches](#Testing-approaches)
 4. [AI Usage](#AI-Usage)
 5. [Improvement Areas](#Improvement-Areas)
 6. [Repository Purpose](#Purpose-of-this-repository)
@@ -21,7 +21,7 @@
 
 ## Project Structure
 
-## Testing Approach
+## Testing Approaches
 
 ## AI Usage
 
