@@ -7,14 +7,17 @@
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## Table of Contents
-1. [What we strived to achieve and learn through this project](#What-we-strived-to-achieve-and-learn-through-this-project)
+1. [Project Introduction](#Project-introduction)
+1. [What we strived to achieve and learn through this project?](#What-we-strived-to-achieve-and-learn-through-this-project)
 2. [Project Structure](#Project-Structure)
 3. [Testing Approaches](#Testing-approach)
 4. [AI Usage](#AI-Usage)
 5. [Improvement Areas](#Improvement-Areas)
 6. [Repository Purpose](#Purpose-of-this-repository)
 
-## The motivation behind the project
+## Project Introduction
+
+## What we strived to achieve and learn through this project?
 
 ## Project Structure
 
