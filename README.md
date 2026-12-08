@@ -1,5 +1,5 @@
 # COMP.SE.200 Software Testing CI Project
-[![Coverage Status](https://coveralls.io/repos/github/MartinYordanov374/COMP.SE.200-Software-Testing/badge.svg)](https://coveralls.io/github/MartinYordanov374/COMP.SE.200-Software-Testing?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/MartinYordanov374/COMP.SE.200-Software-Testing/badge.png)](https://coveralls.io/github/MartinYordanov374/COMP.SE.200-Software-Testing?branch=main)
 # Tech Stack 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Mocha](https://img.shields.io/badge/-mocha-%238D6748.svg?style=for-the-badge&logo=mocha&logoColor=white)
