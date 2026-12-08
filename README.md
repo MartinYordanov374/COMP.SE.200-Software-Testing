@@ -160,11 +160,21 @@ GPT 5.6 seems to have gone the same path but with more organised and in-depth ed
 
 ## Improvement Areas
 The project could be improved by writing more integration tests. This would also raise the likelihood of achieving higher code coverage. In addition, the integration tests could test more than two files at once. That way, we could achieve complete workflows, such as a user adding items to their cart, checking if the total cart value is calculated correctly, and then removing products from the cart.
+
 ## Getting Started
 You could either *fork* or *clone* this repository and change everything to fit your requirements.
 The other option is to just take the workflow file and modify it for your purposes in your repository.
 
 Keep in mind that in any case, you would need to have your own *coveralls GitHub token* as a repository secret. Otherwise, your coverage report part is not going to work.
+
+If you are running the tests locally and you do not need the CI pipeline, then execute the following commands:
+
+```
+npm install
+npm run test-cov
+```
+
+The two commands will first install all of the project dependencies, then run the tests, and generate a coverage report locally.
 
 ## Purpose of this repository
 
