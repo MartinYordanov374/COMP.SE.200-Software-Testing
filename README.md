@@ -16,6 +16,11 @@
 6. [Repository Purpose](#Purpose-of-this-repository)
 
 ## Project Introduction
+This is the CI project for group 38 of COMP.SE.200 (Software Testing) course at Tampere University, 2026. 
+
+For this project, we had to write unit tests for selected files a utility library that course staff presented to us. We do this with the assumption that those files be used in an e-commerce application. 
+
+Besides that, we have to write a test report in which we document any bugs that we find, in addition to the initial testing plan that we came up with during the first part of the project work. 
 
 ## What we strived to achieve and learn through this project?
 
