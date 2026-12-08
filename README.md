@@ -28,7 +28,73 @@ Through this project, we strove to learn how to write unit tests using Mocha and
 During the project work, we strived to achieve a code coverage between 70% and 80%, as we already estimated this to be a realistic target during the initial phase of our testing plan. Our tests achieved a code coverage of 89% (88.792%, to be specific).
 
 ## Project Structure
+The project is structured as shown on the tree below. We wrote our code entirely in the test directory. You will notice that without the AI tests in the **test** directory, we have 9 files. One of them performs integration tests **and** unit tests, thus we actually cover the minimal requirement of testing 10 files.
 
+Note that the utility library has not been modified and is *as-is* in the **src** directory
+```
+.
+├── LICENSE
+├── README.md
+├── package-lock.json
+├── package.json
+├── src
+│   ├── LICENSE
+│   ├── add.js
+│   ├── at.js
+│   ├── camelCase.js
+│   ├── capitalize.js
+│   ├── castArray.js
+│   ├── ceil.js
+│   ├── chunk.js
+│   ├── clamp.js
+│   ├── compact.js
+│   ├── countBy.js
+│   ├── defaultTo.js
+│   ├── defaultToAny.js
+│   ├── difference.js
+│   ├── divide.js
+│   ├── drop.js
+│   ├── endsWith.js
+│   ├── eq.js
+│   ├── every.js
+│   ├── filter.js
+│   ├── get.js
+│   ├── isArguments.js
+│   ├── isArrayLike.js
+│   ├── isArrayLikeObject.js
+│   ├── isBoolean.js
+│   ├── isBuffer.js
+│   ├── isDate.js
+│   ├── isEmpty.js
+│   ├── isLength.js
+│   ├── isObject.js
+│   ├── isObjectLike.js
+│   ├── isSymbol.js
+│   ├── isTypedArray.js
+│   ├── keys.js
+│   ├── map.js
+│   ├── memoize.js
+│   ├── reduce.js
+│   ├── slice.js
+│   ├── toFinite.js
+│   ├── toInteger.js
+│   ├── toNumber.js
+│   ├── toString.js
+│   ├── upperFirst.js
+│   └── words.js
+└── test
+    ├── add.AITests.test.js
+    ├── add.TestSuite.test.js
+    ├── castArray.test.js
+    ├── countBy.test.js
+    ├── endsWith.test.js
+    ├── filter.test.js
+    ├── generatedToNumber.test.js
+    ├── isEmpty.test.js
+    ├── isObject.test.js
+    ├── slice.test.js
+    └── toNumber.test.js
+```
 ## Testing Approaches
 Since the utility library was provided to us in its entirety, the testing method we followed was classical <a href='https://en.wikipedia.org/wiki/White-box_testing'>white-box testing</a> combined with <a href='https://en.wikipedia.org/wiki/Exploratory_testing'>exploratory testing.</a> This allowed us to streamline writing the unit tests and checking their results.
 We also worked in different branches to avoid causing confusion in the codebase or unit testing code.
