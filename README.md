@@ -63,6 +63,18 @@ The way it works is as follows:
 
 
 ## AI Usage
+The course requirements encouraged us to explore how AI could be utilized in writing test cases. We utilized GPT 5.6 as well as <a href='https://proton.me/lumo'>Lumo, the AI assistant by Proton.</a> It offers zero-trust encryption, and it is "built and based in Europe". GPT 5.6 was utilized for **toNumber.js**, and Lumo was utilized for the **add.js** tests.
+
+The purpose of using both AIs was to have them generate test cases for two of our files and use them to compare with our test cases.
+The files we let the AI write test cases for are **add.js** and **toNumber.js**.
+
+You can find the AI-generated files in the **test** directory as **add.AITests.test.js** and **generatedToNumber.test.js**.
+
+In the case of Lumo, what struck us the most is that it completely failed to consider the context in which the add function is supposed to be used (summing the prices of products in the shopping cart). Instead, it treated the add.js function as a generic mathematics function. Maybe this is due to the prompt we gave it. For more context, check the human-authored comment at the end of the **add.AITests.test.js** file.
+
+On the other hand, Lumo tried breaking the function by testing various edge cases, such as sending Symbol data type as a parameter to the function. We did not consider some of those cases when writing our tests.
+
+GPT 5.6 seems to have gone the same path but with more organised and in-depth edge-case test cases. 
 
 ## Improvement Areas
 
