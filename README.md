@@ -102,6 +102,19 @@ We also worked in different branches to avoid causing confusion in the codebase 
 In order to divide the work equally and track tasks effectively, we used GitHub Issues. Later on in the project, we utilized GitHub Issues to also track, report and document bugs. 
 
 Initially we only marked 8 of the files from the utility library as "M", which stands for "Must Test", according to the <a href='https://en.wikipedia.org/wiki/MoSCoW_method'>MoSCoW method.</a>
+
+The files that our tests concerned ended up being:
+1. add.js
+2. castArray.js
+3. countBy.js
+4. endsWith.js
+5. filter.js
+6. isEmpty.js
+7. drop.js (as a part of an integration test with filter.js)
+8. isObject.js
+9. slice.js
+10. toNumber.js
+    
 ### Integration Testing and Prioritization
 Since the course requires students to test at least 10 of the library functions according to our prioritisation, **we had to change our testing plan slightly.** 
 
