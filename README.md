@@ -8,12 +8,12 @@
 
 ## Table of Contents
 1. [Project Introduction](#Project-introduction)
-1. [What we strived to achieve and learn through this project?](#What-we-strived-to-achieve-and-learn-through-this-project)
-2. [Project Structure](#Project-Structure)
-3. [Testing Approaches](#Testing-approaches)
-4. [AI Usage](#AI-Usage)
-5. [Improvement Areas](#Improvement-Areas)
-6. [Repository Purpose](#Purpose-of-this-repository)
+2. [What we strived to achieve and learn through this project?](#What-we-strived-to-achieve-and-learn-through-this-project)
+3. [Project Structure](#Project-Structure)
+4. [Testing Approaches](#Testing-approaches)
+5. [AI Usage](#AI-Usage)
+6. [Improvement Areas](#Improvement-Areas)
+7. [Repository Purpose](#Purpose-of-this-repository)
 
 ## Project Introduction
 This is the CI project for group 38 of COMP.SE.200 (Software Testing) course at Tampere University, 2026. 
@@ -23,6 +23,9 @@ For this project, we had to write unit tests for selected files a utility librar
 Besides that, we have to write a test report in which we document any bugs that we find, in addition to the initial testing plan that we came up with during the first part of the project work. 
 
 ## What we strived to achieve and learn through this project?
+Through this project, we strove to learn how to write unit tests using Mocha and Chai for a JavaScript codebase, since the entire utility library is written in JavaScript. Moreover, we got to practice different kinds of testing and testing approaches besides unit testing, i.e., integration testing where applicable, happy path testing, sad path testing, etc.
+
+During the project work, we strived to achieve a code coverage between 70% and 80%, as we already estimated this to be a realistic target during the initial phase of our testing plan. Our tests achieved a code coverage of 89% (88.792%, to be specific).
 
 ## Project Structure
 
