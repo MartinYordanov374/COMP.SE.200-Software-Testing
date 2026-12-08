@@ -30,6 +30,37 @@ During the project work, we strived to achieve a code coverage between 70% and 8
 ## Project Structure
 
 ## Testing Approaches
+Since the utility library was provided to us in its entirety, the testing method we followed was classical <a href='https://en.wikipedia.org/wiki/White-box_testing'>white-box testing</a> combined with <a href='https://en.wikipedia.org/wiki/Exploratory_testing'>exploratory testing.</a> This allowed us to streamline writing the unit tests and checking their results.
+We also worked in different branches to avoid causing confusion in the codebase or unit testing code.
+
+In order to divide the work equally and track tasks effectively, we used GitHub Issues. Later on in the project, we utilized GitHub Issues to also track, report and document bugs. 
+
+Initially we only marked 8 of the files from the utility library as "M", which stands for "Must Test", according to the <a href='https://en.wikipedia.org/wiki/MoSCoW_method'>MoSCoW method.</a>
+### Integration Testing and Prioritization
+Since the course requires students to test at least 10 of the library functions according to our prioritisation, **we had to change our testing plan slightly.** 
+
+We went over the prioritisation list and selected the "IsEmpty" file, marked as "C" (Could test), to be tested. Since we wanted to practice integration testing, we also looked for a file from the list we could pair it with. Unfortunately, when doing the initial planning, we did not think of integration testing, and we did not include the file "drop" from the utility library in the prioritisation table. However, **we combined the "isEmpty" and "drop" files to perform integration testing between both files.** 
+
+Our idea was that, via both files, we could simulate a user removing items from their shopping cart and check if we can detect any bugs that may occur in this testing scenario, such as items not getting removed or the cart not getting registered as empty if it no longer includes any products.
+
+### Code coverage reports
+Besides writing the tests, the course required us to create a <a href='https://en.wikipedia.org/wiki/Code_coverage'>code coverage</a> report. We chose to use <a href='https://www.npmjs.com/package/c8'>c8</a> and <a href='https://www.npmjs.com/package/mocha-lcov-reporter'>mocha-lcmv-reporter</a>.
+
+By pressing the coverage badge at the top of this README file, you can access our full history of code coverage reports and see how our code coverage percentage changed throughout the project.
+
+### GitHub Actions CI Pipeline
+The course said that we must have a CI pipeline that automates the entire process of installing all dependencies, running the tests and generating the code coverage report. 
+
+You can find our pipeline code in the **.github/workflows** directory with the file name **node.js.yml**.
+
+The way it works is as follows:
+
+1. The pipeline is triggered upon a push to a branch or upon opening a pull request.
+2. The pipeline builds a VM (Virtual Machine), in which it will execute all of the code it runs.
+3. The pipeline installs Node, which is needed for executing the tests and generating test reports later.
+4. The pipeline installs all of the dependencies via npm (Node Package Manager) and runs the testing and test report command.
+5. The pipeline sends the locally generated test coverage data to Coveralls via the Coveralls API, and the code coverage badge gets updated.
+
 
 ## AI Usage
 
