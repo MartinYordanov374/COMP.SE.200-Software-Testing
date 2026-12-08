@@ -156,6 +156,7 @@ On the other hand, Lumo tried breaking the function by testing various edge case
 GPT 5.6 seems to have gone the same path but with more organised and in-depth edge-case test cases. 
 
 ## Improvement Areas
+The project could be improved by writing more integration tests. This would also raise the likelihood of achieving higher code coverage. In addition, the integration tests could test more than two files at once. That way, we could achieve complete workflows, such as a user adding items to their cart, checking if the total cart value is calculated correctly, and then removing products from the cart.
 
 ## Purpose of this repository
 
