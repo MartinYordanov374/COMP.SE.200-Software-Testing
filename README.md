@@ -140,6 +140,8 @@ The way it works is as follows:
 4. The pipeline installs all of the dependencies via npm (Node Package Manager) and runs the testing and test report command.
 5. The pipeline sends the locally generated test coverage data to Coveralls via the Coveralls API, and the code coverage badge gets updated.
 
+Initially, we ran into an issue where the CI pipeline would fail when a test failed, and we had to include the *continue-on-error: true* line. It ensures that the coverage report is still generated, even though some tests might have failed. 
+
 
 ## AI Usage
 The course requirements encouraged us to explore how AI could be utilized in writing test cases. We utilized GPT 5.6 as well as <a href='https://proton.me/lumo'>Lumo, the AI assistant by Proton.</a> It offers zero-trust encryption, and it is "built and based in Europe". GPT 5.6 was utilized for **toNumber.js**, and Lumo was utilized for the **add.js** tests.
