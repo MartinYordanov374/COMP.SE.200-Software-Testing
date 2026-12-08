@@ -13,7 +13,8 @@
 4. [Testing Approaches](#Testing-approaches)
 5. [AI Usage](#AI-Usage)
 6. [Improvement Areas](#Improvement-Areas)
-7. [Repository Purpose](#Purpose-of-this-repository)
+7. [Getting Started](#Getting-Started)
+8. [Repository Purpose](#Purpose-of-this-repository)
 
 ## Project Introduction
 This is the CI project for group 38 of COMP.SE.200 (Software Testing) course at Tampere University, 2026. 
@@ -159,6 +160,11 @@ GPT 5.6 seems to have gone the same path but with more organised and in-depth ed
 
 ## Improvement Areas
 The project could be improved by writing more integration tests. This would also raise the likelihood of achieving higher code coverage. In addition, the integration tests could test more than two files at once. That way, we could achieve complete workflows, such as a user adding items to their cart, checking if the total cart value is calculated correctly, and then removing products from the cart.
+## Getting Started
+You could either *fork* or *clone* this repository and change everything to fit your requirements.
+The other option is to just take the workflow file and modify it for your purposes in your repository.
+
+Keep in mind that in any case, you would need to have your own *coveralls GitHub token* as a repository secret. Otherwise, your coverage report part is not going to work.
 
 ## Purpose of this repository
 
